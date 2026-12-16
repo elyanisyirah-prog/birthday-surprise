@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Munyatul Musolli | Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- DIGITAL RAIN BACKGROUND -->
+    <div class="digital-rain"></div>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="backgroundMusic" src="birthday-song.mp3" loop></audio>
+
+    <main>
+
+        <!-- FIRST PAGE -->
+        <section id="intro" class="screen">
+
+            <p class="small-title">
+                A SPECIAL CELEBRATION
+            </p>
+
+            <h1 id="number">AB24</h1>
+
+            <h2>MUNYATUL MUSOLLI</h2>
+
+            <p class="subtitle">
+                A beautiful journey, a wonderful family.
+            </p>
+
+            <!-- MUSIC PROMPT -->
+            <p id="musicPrompt">
+                ♪ TAP ANYWHERE TO START THE MUSIC ♪
+            </p>
+
+            <button id="startButton">
+                OPEN YOUR SURPRISE ✨
+            </button>
+
+        </section>
+
+
+        <!-- BIRTHDAY PAGE -->
+        <section id="message" class="screen hidden">
+
+            <div class="bubbles"></div>
+
+            <p class="small-title">
+                WITH LOVE AND APPRECIATION
+            </p>
+
+            <h1>HAPPY BIRTHDAY!</h1>
+
+            <h2>To Munyatul Musolli</h2>
+
+            <p class="birthday-message">
+                21 beautiful souls, one unforgettable journey.
+                May every new chapter bring happiness, success
+                and beautiful memories.
+            </p>
+
+
+            <!-- PHOTO SLIDESHOW -->
+            <div class="photo-frame">
+
+                <h2>OUR BEAUTIFUL MEMORIES</h2>
+
+                <div class="slideshow">
+
+                    <img
+                        id="slideshowImage"
+                        src="images/photo01.jpeg"
+                        alt="Munyatul Musolli group memory"
+                    >
+
+                    <button id="previousPhoto" class="slide-button">
+                        ❮
+                    </button>
+
+                    <button id="nextPhoto" class="slide-button">
+                        ❯
+                    </button>
+
+                </div>
+
+                <p id="photoCounter">1 / 24</p>
+
+                <p class="memory-caption">
+                    Every picture tells a beautiful story ✨
+                </p>
+
+            </div>
+
+
+            <!-- CLOSING -->
+            <h2 class="closing">
+                MUNYATUL MUSOLLI ✨
+            </h2>
+
+<div id="finalEnding" class="hidden">
+
+    <h1>FOREVER A FAMILY ✨</h1>
+
+    <p>
+        Thank you for being part of this beautiful journey.
+    </p>
+
+    <h2>FI HIFZILLAH, MUNYATUL MUSOLLI 🤍</h2>
+
+</div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
