@@ -519,3 +519,8 @@ button {
         transform: translateY(-8px);
     }
 }
+@media (max-width: 600px) {
+    #particleCanvas {
+        transform: translateY(-40px);
+    }
+}
