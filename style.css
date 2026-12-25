@@ -521,6 +521,6 @@ button {
 }
 @media (max-width: 600px) {
     #particleCanvas {
-        transform: translateY(0);
+        transform: translateY(-30px);
     }
 }
