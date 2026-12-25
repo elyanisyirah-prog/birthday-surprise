@@ -201,7 +201,8 @@ function createParticles() {
         );
 
         const offsetX = (canvas.width - 1000 * scale) / 2;
-        const offsetY = (canvas.height - 350 * scale) / 2;
+        const offsetY = (canvas.height - 350 * scale) / 2
+    + (window.innerWidth <= 600 ? -70 : 0);
 
         particles.forEach(p => {
             const tx = offsetX + p.targetX * scale;
