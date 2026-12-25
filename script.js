@@ -184,7 +184,9 @@ function createParticles() {
                     targetX: x,
                     targetY: y,
                     size: Math.random() * 2 + 1,
-                    speed: Math.random() * 0.04 + 0.02
+                    speed: window.innerWidth <= 600
+    ? Math.random() * 0.08 + 0.08
+    : Math.random() * 0.04 + 0.02
                 });
             }
         }
