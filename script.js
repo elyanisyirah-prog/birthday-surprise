@@ -97,13 +97,7 @@ function createDigitalRain() {
 
         drops.forEach(drop => {
             ctx.beginPath();
-            ctx.arc(
-                drop.x,
-                drop.y,
-                drop.size,
-                0,
-                Math.PI * 2
-            );
+            ctx.arc(drop.x, drop.y, drop.size, 0, Math.PI * 2);
 
             ctx.fillStyle = `rgba(16, 220, 145, ${drop.opacity})`;
             ctx.shadowBlur = 12;
@@ -260,10 +254,11 @@ function createBubbles() {
 
 
 // PHOTO SLIDESHOW
+// GAMBAR BERADA TERUS DALAM REPOSITORY
 const photos = Array.from(
     { length: 24 },
     (_, index) =>
-        `images/photo${String(index + 1).padStart(2, "0")}.jpeg`
+        `photo${String(index + 1).padStart(2, "0")}.jpeg`
 );
 
 const slideshowImage = document.getElementById("slideshowImage");
@@ -371,7 +366,7 @@ createDigitalRain();
 createParticles();
 
 
-// BACKGROUND MUSIC - FIRST PAGE
+// BACKGROUND MUSIC
 const backgroundMusic =
     document.getElementById("backgroundMusic");
 
