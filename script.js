@@ -146,7 +146,7 @@ function createParticles() {
     canvas.style.width = "100%";
     canvas.style.height = "100%";
     canvas.style.pointerEvents = "none";
-    canvas.style.zIndex = "2";
+    canvas.style.zIndex = "0";
 
     document.body.appendChild(canvas);
 
@@ -195,14 +195,22 @@ function createParticles() {
     function animate() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-        const scale = Math.min(
-            canvas.width / 1100,
-            canvas.height / 450
-        );
+        const isMobile = window.innerWidth <= 600;
 
-        const offsetX = (canvas.width - 1000 * scale) / 2;
-        const offsetY = (canvas.height - 350 * scale) / 2
-    + (window.innerWidth <= 600 ? -70 : 0);
+const scale = isMobile
+    ? Math.min(
+        canvas.width / 1100,
+        canvas.height / 450
+      )
+    : Math.min(
+        canvas.width / 1600,
+        canvas.height / 700
+      );
+
+const offsetX = (canvas.width - 1000 * scale) / 2;
+
+const offsetY = (canvas.height - 350 * scale) / 2
+    + (isMobile ? -70 : -90);
 
         particles.forEach(p => {
             const tx = offsetX + p.targetX * scale;
